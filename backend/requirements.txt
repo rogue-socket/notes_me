@@ -1,0 +1,19 @@
+# Platform: Python 3.11.14 (notes_me_env1)
+fastapi==0.110.3
+uvicorn==0.29.0
+pydantic==2.6.4
+python-dotenv==1.0.1
+langchain==0.2.14
+langchain-google-genai==1.0.8
+langgraph==0.2.27
+python-multipart==0.0.6
+Pillow==10.0.1
+pytesseract==0.3.13
+PyPDF2==3.0.0
+sentence-transformers==2.3.0
+numpy==1.26.0
+torch==2.2.2
+pytest==8.4.0
+
+# NOTE: If `uv pip` reports “no matching distribution” for torch, download
+# the wheel that matches your macOS/arch from https://download.pytorch.org/whl/cpu/

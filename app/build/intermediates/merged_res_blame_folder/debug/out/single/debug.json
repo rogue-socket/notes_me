@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.notesme.app-merged_res-51:/drawable_ic_launcher.xml.flat",
+        "source": "com.example.notesme.app-main-53:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.notesme.app-merged_res-51:/drawable_ic_launcher_round.xml.flat",
+        "source": "com.example.notesme.app-main-53:/drawable/ic_launcher_round.xml"
+    }
+]
